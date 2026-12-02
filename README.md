@@ -4,24 +4,6 @@ PyMoney est une application bancaire pédagogique en console. Elle permet de gé
 
 > **Périmètre pédagogique :** ce projet est une simulation. Il ne traite pas de vrais paiements et ne doit pas être utilisé pour gérer de l'argent réel.
 
-## Membres du binôme et répartition du travail
-
-Complétez cette section avec les véritables noms et les tâches effectivement réalisées. Ne conservez pas les exemples entre crochets sans les vérifier.
-
-### Membre 1 — [Nom et prénom]
-- **Degré d'implication :** [ex. 50 % — à confirmer par le binôme].
-- Conception et implémentation de : [modules/fonctionnalités réellement réalisés].
-- Tests effectués : [scénarios réellement testés].
-- Participation à la relecture et à la compréhension du code de l'autre membre : [préciser].
-
-### Membre 2 — [Nom et prénom]
-- **Degré d'implication :** [ex. 50 % — à confirmer par le binôme].
-- Conception et implémentation de : [modules/fonctionnalités réellement réalisés].
-- Tests effectués : [scénarios réellement testés].
-- Participation à la relecture et à la compréhension du code de l'autre membre : [préciser].
-
-**Important :** la répartition ci-dessus est un modèle à compléter. Les deux membres doivent être capables d'expliquer l'ensemble du programme pendant la soutenance.
-
 ## Fonctionnalités
 
 - **v0.1 :** compte initial, numéro masqué, dépôt, retrait, frais et reçu.
