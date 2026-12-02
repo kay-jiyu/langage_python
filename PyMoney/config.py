@@ -1,0 +1,23 @@
+# """Configuration et règles métier de PyMoney."""
+
+MONTANT_MIN = 100
+SOLDE_MAX = 2_000_000
+PLAFOND_JOUR = 1_000_000
+TAUX_TRANSFERT = 0.01  # 1 %
+
+GRILLE_RETRAIT = [
+    (5_000, 50),
+    (20_000, 150),
+    (100_000, 400),
+    (500_000, 1_000),
+]
+
+SEUIL_NUIT = 30_000
+HEURE_DEBUT_NUIT = 22
+HEURE_FIN_NUIT = 6
+SEUIL_RAFALE = 3
+FENETRE_RAFALE_MINUTES = 10
+MULTIPLICATEUR_INHABITUEL = 10
+
+FICHIER_COMPTES = "comptes.json"
+FICHIER_EXPORT = "transactions.csv"
