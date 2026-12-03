@@ -1,4 +1,4 @@
-# PyMoney — Projet de contrôle continu Python
+# PyMoney
 
 PyMoney est une application bancaire pédagogique en console. Elle permet de gérer plusieurs comptes, d'effectuer des dépôts, retraits et transferts, de conserver un historique, de sauvegarder les données et d'analyser les transactions.
 
