@@ -107,6 +107,5 @@ Ces fichiers de données locales ne doivent pas être ajoutés au dossier de rem
 ## Limites connues
 
 - Les comptes et opérations sont fictifs.
-- Les règles de fraude sont heuristiques : une alerte indique une opération à examiner, pas une fraude prouvée.
 - Les seuils de détection sont configurables et doivent être validés avec le cahier de cours complet.
 - L'application ne comporte pas de système de mot de passe ou d'authentification sécurisée : la connexion se fait par numéro de compte pour l'exercice.
